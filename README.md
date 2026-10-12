@@ -1,39 +1,35 @@
-# 💫 About Me:
-## 👋 Hi, I'm Muhammad Ilyas Junejo  <br><br>🎓 Software Engineering Student  <br>💻 Passionate about Web Development & Programming  <br>🌱 Currently learning Data Structures & Modern Web Technologies  <br>🚀 Interested in building real-world projects and improving problem-solving skills  <br><br>I believe in continuous learning and writing clean, efficient code.  <br>Always exploring new technologies and improving every day.<br>
+# Hi, I'm M. Ilyas Junejo 👋
 
+### Data Science Student | Machine Learning | Generative AI
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ilyass07155&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ilyass07155&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass07155&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I'm learning Data Science and building practical projects to strengthen my understanding of Python, data analysis, and machine learning. I enjoy learning by experimenting, documenting what I discover, and improving projects step by step.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ilyass07155&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+- 📊 Exploring data analysis, visualization, and machine learning
+- 🐍 Practicing Python and the data-science ecosystem
+- 🤖 Learning about machine learning and Generative AI
+- 🌱 Focused on consistent learning and project-based practice
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Featured projects
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ilyass07155&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- 🚗 [Car Price Prediction](https://github.com/ilyasjunejo/CodeAlpha_CarPricePrediction) — regression workflow, exploratory analysis, and model evaluation using synthetic data.
+- 🌸 [Iris Flower Classification](https://github.com/ilyasjunejo/CodeAlpha_IrisClassification) — classification models, evaluation metrics, and visualizations.
+- 🚆 [Railway Management System](https://github.com/ilyasjunejo/2nd-Semester-final-project-Railway-management-System) — a Java desktop application project.
+- ☕ [Brew Haven Coffee](https://github.com/ilyasjunejo/brew-haven-coffee) — a coffee-shop web application with a Node.js backend and SQLite database.
+
+## Tools I'm learning and using
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+## Connect
+
+- GitHub: [@ilyasjunejo](https://github.com/ilyasjunejo)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ilyass07155&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->## Hi there 👋
-
-<!--
-**ilyass07155/ilyass07155** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Learning consistently. Building in public. Improving one project at a time.*
